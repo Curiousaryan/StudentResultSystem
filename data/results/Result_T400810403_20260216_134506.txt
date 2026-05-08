@@ -1,0 +1,28 @@
+========================================
+       STUDENT RESULT REPORT
+========================================
+Generated: 16-02-2026 13:45:06
+========================================
+
+--- STUDENT INFORMATION ---
+Roll Number    : T400810403
+Name           : Yash
+Email          : YashP23@gmail.com
+Mother's Name  : Jyoti
+
+--- SUBJECT MARKS ---
+Artificial Neural Networks     : 100.00 / 100
+Computer Neural Networks       :  98.00 / 100
+Java Programming               :  78.00 / 100
+Fundamentals of AI & ML        :  90.00 / 100
+Internet of Things             :  88.00 / 100
+
+--- RESULT SUMMARY ---
+Total Marks    : 454.00 / 500
+Percentage     : 90.80%
+Grade          : A+ (Outstanding)
+Result Status  : PASS
+
+========================================
+    END OF RESULT REPORT
+========================================

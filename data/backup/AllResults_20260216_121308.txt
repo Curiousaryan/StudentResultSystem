@@ -1,0 +1,22 @@
+========================================
+    ALL STUDENTS RESULTS BACKUP
+========================================
+Generated: 16-02-2026 12:13:08
+Total Students: 2
+========================================
+
+--- STUDENT 1 ---
+Roll Number: T400810402
+Name: Atharva
+Marks: 23.00, 89.00, 74.00, 22.00, 100.00
+Total: 308.00 | Percentage: 61.60% | Grade: B | Status: FAIL
+
+--- STUDENT 2 ---
+Roll Number: T400810401
+Name: Manish
+Marks: 78.00, 67.00, 90.00, 98.00, 78.00
+Total: 411.00 | Percentage: 82.20% | Grade: A | Status: PASS
+
+========================================
+         END OF BACKUP
+========================================

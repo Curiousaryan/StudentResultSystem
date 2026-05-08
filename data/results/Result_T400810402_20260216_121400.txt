@@ -1,0 +1,28 @@
+========================================
+       STUDENT RESULT REPORT
+========================================
+Generated: 16-02-2026 12:14:00
+========================================
+
+--- STUDENT INFORMATION ---
+Roll Number    : T400810402
+Name           : Atharva
+Email          : atharvashinde07062004@gmail.com
+Mother's Name  : Ashwini
+
+--- SUBJECT MARKS ---
+Artificial Neural Networks     :  23.00 / 100
+Computer Neural Networks       :  89.00 / 100
+Java Programming               :  74.00 / 100
+Fundamentals of AI & ML        :  22.00 / 100
+Internet of Things             : 100.00 / 100
+
+--- RESULT SUMMARY ---
+Total Marks    : 308.00 / 500
+Percentage     : 61.60%
+Grade          : B (Good)
+Result Status  : FAIL
+
+========================================
+    END OF RESULT REPORT
+========================================

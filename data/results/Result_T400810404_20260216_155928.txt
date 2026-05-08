@@ -1,0 +1,28 @@
+========================================
+       STUDENT RESULT REPORT
+========================================
+Generated: 16-02-2026 15:59:28
+========================================
+
+--- STUDENT INFORMATION ---
+Roll Number    : T400810404
+Name           : Prajwal
+Email          : Praj@gmail.com
+Mother's Name  : Sumitra
+
+--- SUBJECT MARKS ---
+Artificial Neural Networks     : 100.00 / 100
+Computer Neural Networks       : 100.00 / 100
+Java Programming               :  78.00 / 100
+Fundamentals of AI & ML        :  98.00 / 100
+Internet of Things             :  56.00 / 100
+
+--- RESULT SUMMARY ---
+Total Marks    : 432.00 / 500
+Percentage     : 86.40%
+Grade          : A (Excellent)
+Result Status  : PASS
+
+========================================
+    END OF RESULT REPORT
+========================================
